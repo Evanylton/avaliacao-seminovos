@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>My Fix — Quanto vale seu iPhone?</title>
+<meta name="claude:search" content="Simulador de avaliação automática de iPhones da My Fix, loja de Assú/RN. O cliente escolhe modelo e armazenamento, informa cor, bateria, funcionamento, conservação e acessórios e vê na hora quanto o aparelho vale na troca por outro iPhone. Visual limpo e minimalista, inspirado na Apple.">
+<meta name="color-scheme" content="light only"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+/* Paleta (regra 60-30-10): neutros claros 60% · grafite 30% · azul de destaque 10% */
+:root{color-scheme:light;--bg:#F5F5F7;--card:#fff;--tx:#1d1d1f;--tx2:#6e6e73;--ln:#e3e3e8;--brand:#0a74da;--soft:#e8f1fc;--gray:#e8e8eb;--ok:#1f9d55;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"SF Pro Display","SF Pro Text",Inter,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+.w{max-width:620px;margin:0 auto;padding:14px 16px 160px}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.hd{flex-wrap:wrap;gap:6px 10px}.hl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.hl .eb{margin:0;font-size:10.5px;padding:5px 10px}.lg{font-size:20px;font-weight:800;letter-spacing:.05em;color:var(--tx)}.pt{font-size:13px;color:var(--tx2)}
+.pb{height:4px;background:var(--ln);border-radius:4px;overflow:hidden;margin-bottom:18px}.pb i{display:block;height:100%;background:var(--brand);transition:width .4s}
+.bk{background:none;border:0;color:var(--brand);font-weight:600;padding:4px 0;margin-bottom:10px;cursor:pointer;font-size:15px}
+.anim{animation:in .3s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.eb{display:inline-block;background:var(--soft);color:var(--brand);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+h1{font-size:clamp(27px,7.2vw,38px);letter-spacing:-.025em;line-height:1.1;margin:0 0 10px;font-weight:800}
+.sub{color:var(--tx2);font-size:16px;line-height:1.45;margin:0 0 22px}
+h2{font-size:13px;margin:22px 0 10px;color:var(--tx2);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.card{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05);position:relative}
+.lb{font-size:13px;font-weight:600;margin:0 0 6px;display:block}.lb+.dd{margin-bottom:14px}.lb+.dd:last-child{margin-bottom:0}
+.dd{position:relative}.ddb{width:100%;font-size:17px;padding:15px 16px;border-radius:14px;border:1.5px solid var(--ln);background:#f7f7f9;display:flex;justify-content:space-between;align-items:center;cursor:pointer;text-align:left}.ddb.op{border-color:var(--brand)}.ddb .p0{color:var(--tx2)}.ddb.dis{opacity:.5;cursor:not-allowed}.ddb svg{width:18px;height:18px;stroke:var(--tx2);fill:none;stroke-width:2;flex:none}
+.ddl{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:30;background:#fff;border:1px solid var(--ln);border-radius:16px;box-shadow:0 16px 36px rgba(0,0,0,.18);max-height:calc(7*52px + 12px);overflow-y:auto;padding:6px;overscroll-behavior:contain}
+.ddi{display:flex;flex-direction:column;justify-content:center;width:100%;height:52px;padding:0 14px;border:0;background:none;border-radius:12px;text-align:left;cursor:pointer;font-size:16px}.ddi:hover{background:var(--bg)}.ddi.on{background:var(--brand);color:#fff}.ddi.off{opacity:.5;cursor:not-allowed}.ddi small{font-size:11.5px;color:var(--tx2)}
+.o{display:flex;align-items:center;gap:12px;width:100%;background:var(--card);border:2px solid var(--ln);border-radius:16px;padding:13px 14px;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}.o:hover{border-color:#b9c9dc}.o.on{border-color:var(--brand);background:var(--soft)}
+.ot{flex:1}.ot b{display:block;font-size:15px;font-weight:600}.ot small{display:block;color:var(--tx2);font-size:12.5px;margin-top:2px}
+.ck{width:22px;height:22px;border-radius:50%;border:2px solid #c7c7cc;flex:none;position:relative}.on .ck{background:var(--brand);border-color:var(--brand)}.on .ck::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.l{display:flex;flex-direction:column;gap:8px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bt{width:48px;height:24px;flex:none}
+.pc{background:var(--card);border-radius:20px;padding:14px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 18px rgba(0,0,0,.04)}.pch{display:flex;align-items:center;gap:12px;margin-bottom:12px}.pch .n{width:38px;height:38px;border-radius:12px;background:var(--soft);display:grid;place-items:center}.pch .n svg{width:22px;height:22px;stroke:var(--brand);fill:none;stroke-width:1.8}.pch small{color:var(--tx2);font-size:12px;display:block}.pch b{font-size:17px}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:16px 8px;margin-top:14px}.cc{background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:9px;padding:4px 2px}.dot{width:58px;height:58px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12),0 4px 10px rgba(0,0,0,.12);transition:transform .15s}.cc:hover .dot{transform:scale(1.07)}.cc.on .dot{outline:3px solid var(--brand);outline-offset:3px}.cc small{font-size:12px;text-align:center;line-height:1.2}
+.pv{background:var(--gray);border-radius:22px;padding:16px 16px 14px;text-align:center;margin-bottom:16px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.04)}.pt1{font-size:17px;font-weight:700;letter-spacing:.03em}.pt1 em{font-style:normal;color:var(--brand);margin-left:8px}.pv .ph,.res .ph{display:block;height:92px;margin:8px auto 10px}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;text-align:left;border-top:1px solid rgba(0,0,0,.08);padding-top:10px}.pg small{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--tx2)}.pg b{font-size:13px;font-weight:600}
+.how ol{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}.how li{display:flex;gap:14px;align-items:flex-start}.how i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--tx);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px}.how b{display:block;font-size:15px}.how span{color:var(--tx2);font-size:13.5px;line-height:1.35}.trust{text-align:center;color:var(--tx2);font-size:12.5px;margin-top:24px}
+.cf{margin-top:16px;width:100%;border:0;border-radius:999px;padding:15px;background:var(--tx);color:#fff;font-weight:600;cursor:pointer}
+.res{background:var(--card);border-radius:26px;padding:26px 18px;text-align:center;box-shadow:0 8px 28px rgba(0,0,0,.06)}.val{font-size:clamp(44px,12vw,64px);font-weight:800;letter-spacing:-.03em;margin:6px 0 10px;color:var(--tx)}
+.sm{text-align:left;margin:20px 0 6px;font-size:14.5px}.sm div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--ln)}.sm span{color:var(--tx2)}.sm b{text-align:right;font-weight:500}
+.fl{text-align:left;background:var(--bg);border-radius:14px;padding:12px 14px;margin:14px 0;font-size:13.5px;line-height:1.5}.fl b{display:block;margin-bottom:4px}.fl div::before{content:"•";color:var(--brand);margin-right:8px}
+.cta{display:block;background:var(--tx);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:16px;margin-top:16px}.cta.wa{background:#25D366;color:#073b1a}
+.nt{font-size:12.5px;color:var(--tx2);margin-top:16px;line-height:1.4}.rs{background:none;border:0;color:var(--brand);margin-top:14px;cursor:pointer;font-weight:600}
+</style></head><body>
+<div class="w"><div class="hd"><div class="hl"><div class="lg">MYFIX</div><span class="eb">Avaliação automática de seminovos</span></div><div class="pt" id="pt"></div></div><div class="pb"><i id="pg"></i></div><div id="app"></div></div>
+<script>
+/* ============ BASE COMERCIAL (edite aqui) ============ */
+// Número do WhatsApp: formato internacional, só dígitos
+const CONFIG={whatsapp:"5584998544265",reserva:100,descMarcas:100,
+ bateria:{bonus:50,bonusMin:95,neutroMin:85},
+ cor:{modelo:"14",cores:["(PRODUCT)RED","Amarelo"],desc:100},
+ caixa:{sim:0,nao:-50},cabo:{sim:50,nao:-50}};
+// custo de troca da bateria por modelo
+const BAT={"13":200,"14":200,"15":200,"16":300,"17":400,"13 Pro":300,"14 Pro":300,"15 Pro":300,"16 Pro":300,"17 Pro":400,"13 Pro Max":300,"14 Pro Max":300,"15 Pro Max":300,"16 Pro Max":400,"17 Pro Max":400};
+// preço à vista e margem: [preço, margem] por armazenamento
+const PRECO={
+"13":{128:[2200,400],256:[2400,400]},"14":{128:[2400,500],256:[2600,400]},"15":{128:[3100,400],256:[3400,400]},"16":{128:[4000,500],256:[4400,500]},"17":{256:[5300,600]},
+"13 Pro":{128:[2800,400],256:[3000,400]},"14 Pro":{128:[3300,500],256:[3500,500]},"15 Pro":{128:[4100,500],256:[4300,500]},"16 Pro":{128:[5000,600],256:[5200,600]},
+"13 Pro Max":{128:[3000,500],256:[3200,500]},"14 Pro Max":{128:[3500,500],256:[3700,500]},"15 Pro Max":{256:[4500,500],512:[4800,500]},"16 Pro Max":{256:[5300,600],512:[5900,600]},"17 Pro Max":{256:[7500,800],512:[8200,900]}};
+// modelos oficiais exibidos (ordem decrescente). img: coloque aqui a URL da foto de cada modelo, se tiver.
+const LISTA=["18 Pro Max","18 Pro","17 Pro Max","17 Pro","17 Air","17","16 Pro Max","16 Pro","16 Plus","16","15 Pro Max","15 Pro","15 Plus","15","14 Pro Max","14 Pro","14 Plus","14","13 Pro Max","13 Pro","13","13 mini"];
+// Imagens reais (opcional): IMG["17 Pro Max"]={default:"url","Prateado":"url",...}. Sem URL, usa o desenho provisório.
+const IMG={};
+const imgOf=(m,c)=>{const o=IMG[m]||{};return o[c]||o.default||null};
+const H={"Meia-noite":"#2e3641","Estelar":"#f0ebe3","Azul":"#9fb9d1","Rosa":"#f4d4d2","Verde":"#4a6150","(PRODUCT)RED":"#bf1a2f","Roxo":"#d1cdda","Amarelo":"#f9e479","Glacier":"#a9c3d6","Bordô":"#6d1f2f","Azul-céu":"#bcd3e6","Dourado-claro":"#eadfc8","Branco-nuvem":"#f2f1ee","Preto":"#3b3b3d","Branco":"#f2f2f2","Verde-acinzentado":"#a9c9c4","Ultramarino":"#9aaff6","Azul-névoa":"#a9b9cf","Sálvia":"#b4c0a8","Lavanda":"#cdc3e0","Grafite":"#54524f","Prateado":"#eceef0","Dourado":"#f4e4cc","Azul-sierra":"#a7c1d9","Verde-alpino":"#576856","Preto-espacial":"#2f2d2b","Roxo-profundo":"#5e5370","Titânio natural":"#bab5a9","Titânio azul":"#3f4a54","Titânio branco":"#f2f1ed","Titânio preto":"#3b3b3d","Titânio-deserto":"#bfa48f","Azul-profundo":"#2f3d57","Laranja-cósmico":"#d9702d"};
+const P13=["Grafite","Prateado","Dourado","Azul-sierra","Verde-alpino"],P14=["Preto-espacial","Prateado","Dourado","Roxo-profundo"],P15=["Titânio natural","Titânio azul","Titânio branco","Titânio preto"],P16=["Titânio preto","Titânio branco","Titânio natural","Titânio-deserto"],P17=["Prateado","Azul-profundo","Laranja-cósmico"],P18=["Preto","Prateado","Glacier","Bordô"];
+const CORES={"13":["Meia-noite","Estelar","Azul","Rosa","Verde","(PRODUCT)RED"],"14":["Meia-noite","Estelar","Azul","Roxo","Amarelo","(PRODUCT)RED"],"15":["Preto","Azul","Verde","Amarelo","Rosa"],"16":["Preto","Branco","Rosa","Verde-acinzentado","Ultramarino"],"17":["Preto","Branco","Azul-névoa","Sálvia","Lavanda"],
+"13 Pro":P13,"13 Pro Max":P13,"14 Pro":P14,"14 Pro Max":P14,"15 Pro":P15,"15 Pro Max":P15,"16 Pro":P16,"16 Pro Max":P16,"17 Pro Max":P17,"17 Pro":P17,"17 Air":["Azul-céu","Dourado-claro","Branco-nuvem","Preto-espacial"],"18 Pro":P18,"18 Pro Max":P18};
+Object.assign(CORES,{"13 mini":CORES["13"],"14 Plus":CORES["14"],"15 Plus":CORES["15"],"16 Plus":CORES["16"]});
+/* ============ MOTOR DE AVALIAÇÃO (independente da interface) ============ */
+// @core-start
+function avaliar(a,C=CONFIG){
+ const p=(PRECO[a.modelo]||{})[a.arm],bc=BAT[a.modelo];
+ if(!p||bc==null)return{s:"erro",msg:"Parâmetro comercial ausente para este modelo/armazenamento."};
+ if(a.defeitos&&a.defeitos.length||a.pecas&&a.pecas.length||[a.tela,a.traseira,a.laterais].includes("reparo"))return{s:"presencial"};
+ let v=p[0]-p[1]-C.reserva,bat=0;
+ if(a.orig==="outra")bat=-bc;
+ else{const h=+a.saude;bat=h>=C.bateria.bonusMin?C.bateria.bonus:h>=C.bateria.neutroMin?0:-bc}
+ v+=bat;
+ if([a.tela,a.traseira,a.laterais].includes("fortes"))v-=C.descMarcas;
+ if(a.modelo===C.cor.modelo&&C.cor.cores.includes(a.cor))v-=C.cor.desc;
+ v+=C.caixa[a.caixa]+C.cabo[a.cabo];
+ return v<=0?{s:"presencial"}:{s:"ok",valor:v,bat};
+}
+// @core-end
+/* ============ INTERFACE ============ */
+const brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const NEW=()=>({modelo:null,arm:null,cor:null,saude:"",orig:null,func:null,defeitos:[],fezReparo:null,pecas:[],tela:null,traseira:null,laterais:null,caixa:null,cabo:null});
+const S={step:0,from:0,open:null,anim:true,a:NEW()};
+const DEF=["Face ID","Câmeras","Microfone","Alto-falantes","Botões","Carregamento","Conectividade","Outros problemas"];
+const ORIG={orig:"Original Apple",myfix:"Substituída pela My Fix",outra:"Substituída em outra assistência"};
+const faixa=h=>h>=95?"100% a 95%":h>=85?"94% a 85%":"84% ou menos";
+const lista=x=>x.length>1?x.slice(0,-1).join(", ")+" e "+x[x.length-1]:x[0];
+const marcas=a=>[["tela",a.tela],["traseira",a.traseira],["laterais",a.laterais]].filter(x=>x[1]==="fortes").map(x=>x[0]);
+const $=id=>document.getElementById(id);
+const nome=m=>"iPhone "+m;
+function phone(c,pro){const f=H[c]||"#d2d2d7",l=pro?'<circle cx="19" cy="17" r="4.5"/><circle cx="31" cy="17" r="4.5"/><circle cx="25" cy="28" r="4.5"/>':'<circle cx="19" cy="17" r="4.5"/><circle cx="31" cy="26" r="4.5"/>';
+ return `<svg class="ph" viewBox="0 0 50 96"><rect x="1" y="1" width="48" height="94" rx="10" fill="${f}" stroke="#8e8e93" stroke-opacity=".5"/><rect x="11" y="9" width="28" height="${pro?26:24}" rx="7" fill="#000" fill-opacity=".14"/><g fill="#1d1d1f" fill-opacity=".75" transform="translate(0,-2)">${l}</g></svg>`}
+const bat=(p,c)=>`<svg class="bt" viewBox="0 0 46 24"><rect x="1" y="1" width="39" height="22" rx="6" fill="none" stroke="#8e8e93" stroke-width="2"/><rect x="42" y="8" width="3" height="8" rx="1.5" fill="#8e8e93"/><rect x="4.5" y="4.5" width="${32*p}" height="15" rx="3.5" fill="${c}"/></svg>`;
+function opt(k,v,label,sub,ico){const on=Array.isArray(S.a[k])?S.a[k].includes(v):String(S.a[k])===String(v);return `<button class="o${on?" on":""}" onclick="pick('${k}','${v}')">${ico||""}<span class="ot"><b>${label}</b>${sub?`<small>${sub}</small>`:""}</span><span class="ck"></span></button>`}
+const chev='<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>';
+function dd(k,ph,items,cur,dis){const c=items.find(i=>String(i.v)===String(cur));return `<div class="dd"><button class="ddb${S.open===k?" op":""}${dis?" dis":""}" ${dis?"disabled":""} onclick="tg('${k}')"><span class="${c?"":"p0"}">${c?c.l:ph}</span>${chev}</button>${S.open===k?`<div class="ddl">${items.map(i=>i.off?`<div class="ddi off">${i.l}<small>Indisponível para avaliação no momento.</small></div>`:`<button class="ddi${String(i.v)===String(cur)?" on":""}" onclick="pick('${k}','${i.v}')">${i.l}</button>`).join("")}</div>`:""}</div>`}
+const DONE=[a=>a.modelo&&a.arm,a=>a.cor,a=>a.orig&&a.saude,a=>a.func==="sim"&&a.fezReparo==="nao",a=>a.tela&&a.traseira&&a.laterais,a=>a.caixa&&a.cabo];
+const CLR=[a=>a.arm=null,a=>a.cor=null,a=>a.orig=null,a=>a.fezReparo=null,a=>a.laterais=null,a=>a.cabo=null];
+function go(n,fwd){if(fwd&&n<6&&DONE[n](S.a))CLR[n](S.a);if(n===6)S.from=S.step;S.step=n;S.open=null;S.anim=true;draw();scrollTo(0,0)}
+function reset(){S.a=NEW();go(0)}
+function tg(k){S.open=S.open===k?null:k;draw()}
+function pick(k,v){const a=S.a;S.open=null;
+ if(k==="defeitos"||k==="pecas"){a[k]=a[k].includes(v)?a[k].filter(x=>x!==v):[...a[k],v];return draw()}
+ if(k==="modelo"&&a.modelo!==v){a.arm=null;a.cor=null}
+ a[k]=v;if(k==="func"&&v==="sim")a.defeitos=[];if(k==="fezReparo"&&v==="nao")a.pecas=[];
+ const s=S.step;
+ if(v==="reparo")return go(6);
+ if(s===0&&a.modelo&&a.arm)return go(1,1);
+ if(s===1&&a.cor)return go(2,1);
+ if(s===2&&a.orig&&a.saude)return go(3,1);
+ if(s===3&&a.func==="sim"&&a.fezReparo==="nao")return go(4,1);
+ if(s===4&&a.tela&&a.traseira&&a.laterais)return go(5,1);
+ if(s===5&&a.caixa&&a.cabo)return go(6);
+ draw()}
+function preview(an){const a=S.a,s=S.step;if(!a.modelo||s>5||s===0)return"";
+ const r=[];if(s>1)r.push(["Cor",a.cor]);if(s>2)r.push(["Bateria",faixa(a.saude)+" · "+ORIG[a.orig]]);if(s>3)r.push(["Funcionamento","Perfeito, sem reparos"]);if(s>4){const m=marcas(a);r.push(["Conservação",m.length?"Marcas fortes: "+lista(m):"Bom estado"])}
+ const pic=imgOf(a.modelo,a.cor)?`<img class="ph" src="${imgOf(a.modelo,a.cor)}" alt="">`:phone(a.cor||(CORES[a.modelo]||[])[0],/Pro|Air/.test(a.modelo));
+ return `<div class="pv${an}"><div class="pt1">${nome(a.modelo).toUpperCase()}<em>${a.arm} GB</em></div>${pic}${r.length?`<div class="pg">${r.map(x=>`<div><small>${x[0]}</small><b>${x[1]}</b></div>`).join("")}</div>`:""}</div>`}
+const ico={tela:'<svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5h4"/></svg>',traseira:'<svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="10.5" cy="7" r="1.6"/><circle cx="10.5" cy="12" r="1.6"/><circle cx="13.5" cy="9.5" r="1.1"/></svg>',laterais:'<svg viewBox="0 0 24 24"><rect x="9.5" y="2.5" width="5" height="19" rx="2"/><path d="M12 7v2"/></svg>'};
+const OKL="Excelente ou com pequenas marcas de uso";
+const part=(n,t,k,items)=>`<section class="pc"><div class="pch"><span class="n">${ico[k]}</span><div><small>Parte ${n} de 3</small><b>${t}</b></div></div><div class="l">${items.map(e=>opt(k,e[0],e[1])).join("")}</div></section>`;
+const STEPS=[
+()=>`<h1>Por quanto recebemos o seu iPhone?</h1><p class="sub">Descubra agora por quanto nós recebemos o seu aparelho e use-o como entrada no seu próximo iPhone.</p>
+<div class="card"><span class="lb">Modelo</span>${dd("modelo","Selecione o modelo",LISTA.map(m=>({v:m,l:nome(m),off:!PRECO[m]})),S.a.modelo)}<span class="lb">Armazenamento</span>${dd("arm","Selecione o modelo primeiro",S.a.modelo?Object.keys(PRECO[S.a.modelo]).map(g=>({v:g,l:g+" GB"})):[],S.a.arm,!S.a.modelo)}</div>
+<div class="how"><h2>Como funciona</h2><ol><li><i>1</i><div><b>Conte sobre o seu iPhone</b><span>Modelo, bateria e estado, em poucos toques.</span></div></li><li><i>2</i><div><b>Saiba na hora</b><span>Cálculo automático, sem precisar falar com vendedor.</span></div></li><li><i>3</i><div><b>Faça o seu upgrade</b><span>Chame a My Fix no WhatsApp e use o valor na compra de outro iPhone.</span></div></li></ol></div><p class="trust">My Fix · Assú/RN · Loja especializada em iPhones</p>`,
+()=>`<h1>Qual a cor do seu iPhone?</h1><p class="sub" style="margin:0">Toque na cor do seu aparelho.</p><div class="cols">${(CORES[S.a.modelo]||[]).map(c=>`<button class="cc${S.a.cor===c?" on":""}" onclick="pick('cor','${c}')"><span class="dot" style="background:${H[c]}"></span><small>${c}</small></button>`).join("")}</div>`,
+()=>`<h1>Bateria do seu iPhone</h1><h2>Qual a saúde da bateria?</h2><div class="l">${opt("saude",100,"100% a 95%","",bat(1,"#2fb457"))}${opt("saude",90,"94% a 85%","",bat(.72,"#f2a900"))}${opt("saude",80,"84% ou menos","",bat(.3,"#e5484d"))}</div><h2>A bateria já foi substituída?</h2>${dd("orig","Selecione uma opção",[{v:"orig",l:"Não, é original Apple"},{v:"myfix",l:"Sim, pela My Fix"},{v:"outra",l:"Sim, em outra assistência"}],S.a.orig)}<p class="nt">Saúde da bateria: Ajustes › Bateria › Saúde da Bateria.</p>`,
+()=>{const a=S.a,lst=k=>`<div class="row2" style="margin-top:10px">${DEF.map(d=>opt(k,d,d)).join("")}</div>`;
+ const need=(a.func==="nao"&&!a.defeitos.length)||(a.fezReparo==="sim"&&!a.pecas.length),flag=a.func==="nao"||a.fezReparo==="sim";
+ return `<h1>Funcionamento e reparos</h1><section class="pc" style="margin-top:14px"><div class="pch"><div><small>Pergunta 1 de 2</small><b>Seu iPhone funciona perfeitamente?</b></div></div><div class="l">${opt("func","sim","Sim, funciona perfeitamente")}${opt("func","nao","Não, apresenta algum problema")}</div>${a.func==="nao"?`<h2>Quais problemas?</h2>${lst("defeitos")}`:""}</section><section class="pc"><div class="pch"><div><small>Pergunta 2 de 2</small><b>Já fez reparo no seu aparelho?</b></div></div><div class="row2">${opt("fezReparo","nao","Não")}${opt("fezReparo","sim","Sim")}</div>${a.fezReparo==="sim"?`<h2>Qual peça foi substituída?</h2>${lst("pecas")}<p class="nt">A bateria não entra aqui: ela é perguntada em outra etapa.</p>`:""}</section>${a.func&&a.fezReparo&&flag&&!need?`<button class="cf" onclick="go(6)">Confirmar e continuar</button>`:""}`},
+()=>`<h1>Como está a aparência?</h1><p class="sub">Avalie cada parte separadamente.</p>${part(1,"Tela","tela",[["ok",OKL],["fortes","Marcas fortes e muito aparentes"],["reparo","Trincada, quebrada ou com manchas"]])}${part(2,"Traseira e área da câmera","traseira",[["ok",OKL],["fortes","Marcas fortes e muito aparentes"],["reparo","Trincada ou quebrada"]])}${part(3,"Laterais","laterais",[["ok",OKL],["fortes","Marcas fortes ou pequenos amassados estéticos"],["reparo","Dano estrutural ou que exige reparo"]])}`,
+()=>`<h1>Você tem os acessórios originais?</h1><section class="pc" style="margin-top:14px"><div class="pch"><div><b>Caixa original</b></div></div><div class="row2">${opt("caixa","sim","Sim")}${opt("caixa","nao","Não")}</div></section><section class="pc"><div class="pch"><div><b>Cabo original</b></div></div><div class="row2">${opt("cabo","sim","Sim")}${opt("cabo","nao","Não")}</div></section>`];
+function wa(txt){return `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`}
+function resumo(){const a=S.a,m=marcas(a);return [["Modelo",nome(a.modelo)],["Armazenamento",a.arm+" GB"],["Cor",a.cor],["Saúde da bateria",faixa(a.saude)],["Procedência da bateria",ORIG[a.orig]],["Conservação",m.length?"Marcas de uso forte ou aparente: "+lista(m):"Bom estado"],["Caixa e cabo","Caixa: "+(a.caixa==="sim"?"sim":"não")+" · Cabo: "+(a.cabo==="sim"?"sim":"não")]]}
+function resultado(an){
+ const r=avaliar(S.a),a=S.a;
+ if(r.s==="erro")return `<div class="res${an}"><h1>Avaliação indisponível</h1><p class="sub">${r.msg}</p></div>`;
+ if(r.s==="presencial")return `<div class="res${an}"><h1>Seu iPhone precisa de uma avaliação presencial.</h1><p class="sub">Identificamos uma condição que pode exigir substituição de peças ou reparos. Como os custos desses componentes podem variar, precisamos avaliar seu aparelho pessoalmente para oferecer uma proposta justa.</p><a class="cta wa" target="_blank" rel="noopener" href="${wa("Olá, My Fix! Quero uma avaliação presencial do meu "+nome(a.modelo||"iPhone")+(a.arm?" "+a.arm+" GB":"")+(a.cor?" "+a.cor:"")+".")}">Conversar com a My Fix pelo WhatsApp</a><button class="rs" onclick="reset()">Refazer avaliação</button></div>`;
+ const m=marcas(a),acc=a.caixa==="sim"&&a.cabo==="sim"?"Caixa e cabo originais":a.caixa==="sim"?"Caixa original, sem cabo original":a.cabo==="sim"?"Cabo original, sem caixa original":"Sem caixa e sem cabo originais";
+ const f=[a.orig==="outra"?"Bateria substituída em outra assistência":r.bat>0?"Bateria em ótima saúde":r.bat<0?"Bateria com saúde baixa":"Bateria com saúde dentro do esperado",m.length?"Marcas de uso forte ou aparente: "+lista(m):"Aparelho em bom estado de conservação",acc];
+ const msg=`Olá, My Fix! Fiz a avaliação do meu iPhone no site:\n${resumo().map(x=>x[0]+": "+x[1]).join("\n")}\nValor calculado: ${brl(r.valor)}\nQuero fazer meu upgrade!`;
+ const pic=imgOf(a.modelo,a.cor)?`<img class="ph" src="${imgOf(a.modelo,a.cor)}" alt="">`:phone(a.cor,/Pro|Air/.test(a.modelo));
+ return `<div class="res${an}">${pic}<div class="sub" style="margin:0">Seu iPhone vale na My Fix:</div><div class="val">${brl(r.valor)}</div><p class="sub" style="margin:0">Esse é o valor que você pode utilizar como parte do pagamento de outro iPhone na My Fix.</p><div class="sm">${resumo().map(x=>`<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join("")}</div><div class="fl"><b>Fatores considerados</b>${f.map(x=>`<div>${x}</div>`).join("")}</div><a class="cta" target="_blank" rel="noopener" href="${wa(msg)}">Quero fazer meu upgrade!</a><p class="nt">Valor estimado com base nas informações fornecidas. A proposta está sujeita à conferência das condições físicas e funcionais do aparelho pela My Fix.</p><button class="rs" onclick="reset()">Avaliar outro aparelho</button></div>`}
+function draw(){const an=S.anim?" anim":"";S.anim=false;
+ $("app").innerHTML=(S.step?`<button class="bk" onclick="go(S.step===6?S.from:S.step-1)">‹ Voltar</button>`:"")+(S.step===6?resultado(an):preview(an)+`<div class="${an.trim()}">${STEPS[S.step]()}</div>`);
+ $("pg").style.width=((S.step+1)/7*100)+"%";$("pt").textContent=S.step===6?"Resultado":`Etapa ${S.step+1} de 6`}
+document.addEventListener("click",e=>{if(S.open&&!e.target.closest(".dd")){S.open=null;draw()}});
+draw();
+</script></body></html>
